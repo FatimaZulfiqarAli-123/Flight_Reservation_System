@@ -1,6 +1,7 @@
 # Flight Reservation System Using Dijkstra's Algorithm
-
-![Flight Reservation System](https://github.com/user-attachments/assets/aac9b4ec-56d8-45bb-b454-9e27a320864f)
+<p align="center">
+  <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTPZPU0qrqFAw9pPlN4r9k3AJGtniG9o59Y135xzLyRMCk-ua-Cg0uFykjWDLjnebLQJnSd7fu5OGnaQE4" alt="Airplane wing view above the clouds" width="700">
+</p>
 
 ## Introduction
 
